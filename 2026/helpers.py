@@ -1,12 +1,12 @@
 """
 Advent of Code 2026: helpers
-(its 20254 with some extras)
+(its 2025 with some extras)
 """
 
 
 def load_file(fname):
     with open(fname) as f:
-        return f.read()
+        return f.read().strip("\n")
 
 
 def load_lines(fname):
